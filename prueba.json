@@ -1,8 +1,8 @@
 {
-  "codigo": 1004,
-  "nombre": "0.1.4",
+  "codigo": 1005,
+  "nombre": "0.1.5",
   "android": {
-    "arm64-v8a": { "archivo": "prueba/scriptae-prueba-0.1.4-arm64-v8a.apk", "sha256": "f6865361e131d76cf5c126c7997297e507fd1a75243e07d74a9d43bf298123d8" },
-    "x86_64": { "archivo": "prueba/scriptae-prueba-0.1.4-x86_64.apk", "sha256": "226f49751b3506fb5990d0c6cd3d03dc8150f3b94655820ea235cde1a336ae09" }
+    "arm64-v8a": { "archivo": "prueba/scriptae-prueba-0.1.5-arm64-v8a.apk", "sha256": "6d692e2e058f6f584ef7710ec49ad107b8f71af48ea5d0f193226f0a4f5beeeb" },
+    "x86_64": { "archivo": "prueba/scriptae-prueba-0.1.5-x86_64.apk", "sha256": "59d36c257be783fe9f3279f6e6198b0ceb03164503aed05090f7c1caec269bb3" }
   }
 }
