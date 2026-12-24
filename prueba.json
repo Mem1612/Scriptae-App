@@ -1,8 +1,9 @@
 {
-  "codigo": 1007,
-  "nombre": "0.1.7",
+  "codigo": 1010,
+  "nombre": "0.1.10",
   "android": {
-    "arm64-v8a": { "archivo": "prueba/scriptae-prueba-0.1.7-arm64-v8a.apk", "sha256": "aa2849f090a62f1f86e95ecf2c3a0139fbe451e67cf6a22a5e6fa1616a552559" },
-    "x86_64": { "archivo": "prueba/scriptae-prueba-0.1.7-x86_64.apk", "sha256": "6764ea920c554ff6d4fcd8b54dc1ab68e05339cd6eaefe301b68bbfd692885bc" }
-  }
+    "arm64-v8a": { "archivo": "prueba/scriptae-0.1.10-arm64-v8a.apk", "sha256": "642707b0db366bc9698d8befae9438258357607e4db4838f9471af12808f1f54" },
+    "x86_64": { "archivo": "prueba/scriptae-0.1.10-x86_64.apk", "sha256": "cb2e4fc94206643f501d86a7ddc4a3fbdc773d82f0ca9077d18b9f8e440fa79f" }
+  },
+  "windows": { "archivo": "prueba/scriptae-0.1.10-windows.exe", "sha256": "3ca39529bcda437ec641500f67f231a1a8afb9c9f608485414cab5d1b0ce15eb" }
 }
